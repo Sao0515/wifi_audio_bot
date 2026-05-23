@@ -1,0 +1,80 @@
+Command: ninja flash
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\ucl\xiaozhi\wifi_audio_bot\build\esp-idf\esptool_py && D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.5.4/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/ucl/xiaozhi/wifi_audio_bot/build/partition_table/partition-table.bin D:/ucl/xiaozhi/wifi_audio_bot/build/wifi_audio_bot.bin"
+wifi_audio_bot.bin binary size 0xeb830 bytes. Smallest app partition is 0x300000 bytes. 0x2147d0 bytes (69%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\ucl\xiaozhi\wifi_audio_bot\build\bootloader\esp-idf\esptool_py && D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:/Espressif/frameworks/esp-idf-v5.5.4/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 D:/ucl/xiaozhi/wifi_audio_bot/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6630 bytes. 0x9d0 bytes (9%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\Espressif\frameworks\esp-idf-v5.5.4\components\esptool_py && D:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=D:/Espressif/frameworks/esp-idf-v5.5.4 -D SERIAL_TOOL=D:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;D:/Espressif/frameworks/esp-idf-v5.5.4/components/esptool_py/esptool/esptool.py;--chip;esp32 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=D:/ucl/xiaozhi/wifi_audio_bot/build -P D:/Espressif/frameworks/esp-idf-v5.5.4/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32 -p COM8 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x1000 bootloader/bootloader.bin 0x10000 wifi_audio_bot.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.12.dev1
+Serial port COM8
+Connecting.......
+Chip is ESP32-D0WDQ6 (revision v1.0)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 78:e3:6d:08:fc:6c
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x000fbfff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26160 bytes to 16520...
+Writing at 0x00001000... (50 %)
+Writing at 0x00007571... (100 %)
+Wrote 26160 bytes (16520 compressed) at 0x00001000 in 0.9 seconds (effective 235.8 kbit/s)...
+Hash of data verified.
+Compressed 964656 bytes to 618886...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001cec8... (5 %)
+Writing at 0x000254c5... (7 %)
+Writing at 0x0002a288... (10 %)
+Writing at 0x0002f3c8... (13 %)
+Writing at 0x000352fa... (15 %)
+Writing at 0x0003d973... (18 %)
+Writing at 0x0004740f... (21 %)
+Writing at 0x0004cf8f... (23 %)
+Writing at 0x00052d49... (26 %)
+Writing at 0x0005882c... (28 %)
+Writing at 0x0005e6b1... (31 %)
+Writing at 0x000645fe... (34 %)
+Writing at 0x0006a2bf... (36 %)
+Writing at 0x0006fed6... (39 %)
+Writing at 0x000763bf... (42 %)
+Writing at 0x0007c312... (44 %)
+Writing at 0x00082368... (47 %)
+Writing at 0x00087a17... (50 %)
+Writing at 0x0008cf62... (52 %)
+Writing at 0x00092933... (55 %)
+Writing at 0x000984bb... (57 %)
+Writing at 0x0009dd21... (60 %)
+Writing at 0x000a3333... (63 %)
+Writing at 0x000a8f53... (65 %)
+Writing at 0x000af153... (68 %)
+Writing at 0x000b4abb... (71 %)
+Writing at 0x000ba408... (73 %)
+Writing at 0x000bffb2... (76 %)
+Writing at 0x000c5cc6... (78 %)
+Writing at 0x000cb757... (81 %)
+Writing at 0x000d1475... (84 %)
+Writing at 0x000d7060... (86 %)
+Writing at 0x000dc981... (89 %)
+Writing at 0x000e5886... (92 %)
+Writing at 0x000eb5d7... (94 %)
+Writing at 0x000f1c86... (97 %)
+Writing at 0x000f703e... (100 %)
+Wrote 964656 bytes (618886 compressed) at 0x00010000 in 14.4 seconds (effective 535.7 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.1 seconds (effective 402.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

@@ -1,0 +1,122 @@
+Command: D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM8 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\ucl\xiaozhi\wifi_audio_bot\build\wifi_audio_bot.elf D:\ucl\xiaozhi\wifi_audio_bot\build\bootloader\bootloader.elf --force-color -m 'D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py'
+   : DIO
+[0;32mI (39) bo�ets Jun  8 2016 00:22:57[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 23 2026 08:46:43[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=30280h (197248) map[0m
+[0;32mI (153) esp_image: segment 1: paddr=000402a8 vaddr=3ffb0000 size=043e8h ( 17384) load[0m
+[0;32mI (160) esp_image: segment 2: paddr=00044698 vaddr=40080000 size=0b980h ( 47488) load[0m
+[0;32mI (179) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=9e814h (649236) map[0m
+[0;32mI (401) esp_image: segment 4: paddr=000ee83c vaddr=4008b980 size=0cf8ch ( 53132) load[0m
+[0;32mI (422) esp_image: segment 5: paddr=000fb7d0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (434) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (434) boot: Disabling RNG early entropy source...[0m
+[0;32mI (445) cpu_start: Multicore app[0m
+[0;32mI (453) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (453) cpu_start: Pro cpu start user code[0m
+[0;32mI (453) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (455) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     wifi_audio_bot[0m
+[0;32mI (463) app_init: App version:      1[0m
+[0;32mI (467) app_init: Compile time:     May 23 2026 08:46:11[0m
+[0;32mI (472) app_init: ELF file SHA256:  eea4acac4...[0m
+[0;32mI (476) app_init: ESP-IDF:          v5.5.4[0m
+[0;32mI (480) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (484) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (488) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (492) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (498) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (503) heap_init: At 3FFB8D10 len 000272F0 (156 KiB): DRAM[0m
+[0;32mI (508) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (514) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (519) heap_init: At 4009890C len 000076F4 (29 KiB): IRAM[0m
+[0;32mI (526) spi_flash: detected chip: generic[0m
+[0;32mI (528) spi_flash: flash io: dio[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (542) main_task: Calling app_main()[0m
+[0;32mI (582) wifi:wifi driver task: 3ffc0cf8, prio:23, stack:6656, core=0[0m
+[0;32mI (592) wifi:wifi firmware version: 0947e8b[0m
+[0;32mI (592) wifi:wifi certification version: v7.0[0m
+[0;32mI (592) wifi:config NVS flash: enabled[0m
+[0;32mI (592) wifi:config nano formatting: disabled[0m
+[0;32mI (602) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (602) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (602) wifi:Init management short buffer num: 32[0m
+[0;32mI (612) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (612) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (622) wifi:Init static rx buffer num: 10[0m
+[0;32mI (622) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (632) wifi_init: rx ba win: 6[0m
+[0;32mI (632) wifi_init: accept mbox: 6[0m
+[0;32mI (632) wifi_init: tcpip mbox: 32[0m
+[0;32mI (632) wifi_init: udp mbox: 6[0m
+[0;32mI (642) wifi_init: tcp mbox: 6[0m
+[0;32mI (642) wifi_init: tcp tx win: 5760[0m
+[0;32mI (642) wifi_init: tcp rx win: 5760[0m
+[0;32mI (652) wifi_init: tcp mss: 1440[0m
+[0;32mI (652) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (652) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (662) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (672) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (742) wifi:mode : sta (78:e3:6d:08:fc:6c)[0m
+[0;32mI (742) wifi:enable tsf[0m
+[0;32mI (762) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (762) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (772) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (812) wifi:connected with abcd, aid = 6, channel 1, BW20, bssid = 06:ec:d8:c7:16:b8[0m
+[0;32mI (812) wifi:security: WPA2-PSK, phy: bgn, rssi: -46, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (822) wifi:pm start, type: 1[0m
+
+[0;32mI (822) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (872) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1882) esp_netif_handlers: sta ip: 192.168.137.166, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;33mW (1882) websocket_client: `reconnect_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;33mW (1892) websocket_client: `network_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;32mI (1902) websocket_client: Started[0m
+[0;32mI (1922) wifi:<ba-add>idx:0 (ifx:0, 06:ec:d8:c7:16:b8), tid:0, ssn:7, winSize:64[0m
+[0;32mI (2922) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (3862) WIFI_BOT: 🟢 WSS 連線成功！[0m
+[0;32mI (8662) wifi:state: run -> init (0xc0)[0m
+[0;32mI (8672) wifi:pm stop, total sleep time: 7003286 us / 7848942 us[0m
+
+[0;32mI (8672) wifi:<ba-del>idx:0, tid:0[0m
+[0;32mI (8672) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[1;31mE (8682) esp-tls-mbedtls: read error :-0x004C[0m
+[1;31mE (8682) transport_base: esp_tls_conn_read error, errno=Software caused connection abort[0m
+[1;31mE (8682) transport_ws: Error read data(-76)[0m
+[1;31mE (8692) websocket_client: esp_transport_read() failed with -76, transport_error=ESP_ERR_MBEDTLS_SSL_READ_FAILED, tls_error_code=76, tls_flags=0, errno=113[0m
+[1;31mE (8702) websocket_client: Error receive data[0m
+[0;32mI (8712) websocket_client: Reconnect after 10000 ms[0m
+[0;33mW (8712) WIFI_BOT: 🔴 WSS 連線中斷[0m
+[0;33mW (12692) WIFI_BOT: 🔄 準備錄音：正在建立全新的乾淨連線...[0m
+[0;32mI (12992) websocket_client: Started[0m
+[1;31mE (15992) WIFI_BOT: ❌ 連線建立失敗，無法錄音[0m
+[1;31mE (19992) esp-tls: couldn't get hostname for :xiaohua.54ucl.com: getaddrinfo() returns 202, addrinfo=0x0[0m
+[1;31mE (19992) esp-tls: Failed to open new connection[0m
+[1;31mE (19992) transport_base: Failed to open a new connection[0m
+[1;31mE (19992) transport_ws: Error connecting to host xiaohua.54ucl.com:8011[0m
+[1;31mE (20002) websocket_client: esp_transport_connect() failed with -1, transport_error=ESP_ERR_ESP_TLS_CANNOT_RESOLVE_HOSTNAME, tls_error_code=0, tls_flags=0, esp_ws_handshake_status_code=0, errno=0[0m
+[0;32mI (20022) websocket_client: Reconnect after 10000 ms[0m
+[0;33mW (20022) WIFI_BOT: 🔴 WSS 連線中斷[0m
