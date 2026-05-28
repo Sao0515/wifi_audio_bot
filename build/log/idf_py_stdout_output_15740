@@ -1,0 +1,228 @@
+Command: D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM8 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\ucl\xiaozhi\wifi_audio_bot\build\wifi_audio_bot.elf D:\ucl\xiaozhi\wifi_audio_bot\build\bootloader\bootloader.elf --force-color -m 'D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py'
+$�"%=5
+[0;32mI (39) b�ets Jun  8 2016 00:22:57[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 23 2026 08:46:43[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=35b10h (219920) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00045b38 vaddr=3ffb0000 size=043e8h ( 17384) load[0m
+[0;32mI (168) esp_image: segment 2: paddr=00049f28 vaddr=40080000 size=060f0h ( 24816) load[0m
+[0;32mI (178) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=ae490h (713872) map[0m
+[0;32mI (422) esp_image: segment 4: paddr=000fe4b8 vaddr=400860f0 size=1281ch ( 75804) load[0m
+[0;32mI (452) esp_image: segment 5: paddr=00110cdc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (464) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (464) boot: Disabling RNG early entropy source...[0m
+[0;32mI (474) cpu_start: Multicore app[0m
+[0;32mI (483) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (483) cpu_start: Pro cpu start user code[0m
+[0;32mI (483) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (485) app_init: Application information:[0m
+[0;32mI (489) app_init: Project name:     wifi_audio_bot[0m
+[0;32mI (493) app_init: App version:      368c7f7-dirty[0m
+[0;32mI (498) app_init: Compile time:     May 25 2026 09:39:17[0m
+[0;32mI (503) app_init: ELF file SHA256:  88548ce51...[0m
+[0;32mI (507) app_init: ESP-IDF:          v5.5.4[0m
+[0;32mI (511) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (515) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (519) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (523) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (529) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (534) heap_init: At 3FFB8D20 len 000272E0 (156 KiB): DRAM[0m
+[0;32mI (539) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (544) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (550) heap_init: At 4009890C len 000076F4 (29 KiB): IRAM[0m
+[0;32mI (557) spi_flash: detected chip: generic[0m
+[0;32mI (559) spi_flash: flash io: dio[0m
+[0;32mI (563) main_task: Started on CPU0[0m
+[0;32mI (573) main_task: Calling app_main()[0m
+[0;32mI (613) wifi:wifi driver task: 3ffc0d08, prio:23, stack:6656, core=0[0m
+[0;32mI (623) wifi:wifi firmware version: 0947e8b[0m
+[0;32mI (623) wifi:wifi certification version: v7.0[0m
+[0;32mI (623) wifi:config NVS flash: enabled[0m
+[0;32mI (623) wifi:config nano formatting: disabled[0m
+[0;32mI (633) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (633) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (633) wifi:Init management short buffer num: 32[0m
+[0;32mI (643) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (643) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (653) wifi:Init static rx buffer num: 10[0m
+[0;32mI (653) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (663) wifi_init: rx ba win: 6[0m
+[0;32mI (663) wifi_init: accept mbox: 6[0m
+[0;32mI (663) wifi_init: tcpip mbox: 32[0m
+[0;32mI (663) wifi_init: udp mbox: 6[0m
+[0;32mI (673) wifi_init: tcp mbox: 6[0m
+[0;32mI (673) wifi_init: tcp tx win: 5760[0m
+[0;32mI (673) wifi_init: tcp rx win: 5760[0m
+[0;32mI (683) wifi_init: tcp mss: 1440[0m
+[0;32mI (683) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (683) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (693) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (703) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (773) wifi:mode : sta (78:e3:6d:08:fc:6c)[0m
+[0;32mI (773) wifi:enable tsf[0m
+[0;32mI (783) WIFI_BOT: ✅ Opus 解碼器初始化成功 (24kHz)[0m
+[0;33mW (783) i2s_platform: i2s controller 0 has been occupied by i2s_driver[0m
+[0;32mI (793) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (793) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (803) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (813) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (833) wifi:connected with abcd, aid = 5, channel 1, BW20, bssid = 06:ec:d8:c7:16:b8[0m
+[0;32mI (833) wifi:security: WPA2-PSK, phy: bgn, rssi: -34, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (843) wifi:pm start, type: 1[0m
+
+[0;32mI (843) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (863) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1883) esp_netif_handlers: sta ip: 192.168.137.213, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;33mW (1883) websocket_client: `reconnect_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;33mW (1893) websocket_client: `network_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;32mI (1903) websocket_client: Started[0m
+[0;32mI (2003) wifi:<ba-add>idx:0 (ifx:0, 06:ec:d8:c7:16:b8), tid:0, ssn:12, winSize:64[0m
+[0;32mI (3013) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (4113) WIFI_BOT: 🟢 WSS 連線成功！[0m
+[0;33mW (8043) WIFI_BOT: 🔄 準備錄音：正在刷新連線...[0m
+[0;32mI (8453) websocket_client: Started[0m
+[0;32mI (9483) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (10513) WIFI_BOT: 🟢 WSS 連線成功！[0m
+[0;32mI (10553) WIFI_BOT: 🎤 開始錄音...[0m
+[0;32mI (14943) WIFI_BOT: ⏹️ 停止錄音，等待 AI 回覆...[0m
+[0;32mI (29233) WIFI_BOT: 📥 伺服器訊息: TTS_BEGIN[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x400e5c31  PS      : 0x00060e30  A0      : 0x800dee4a  A1      : 0x3ffd3a40  
+A2      : 0x3ffc7b48  A3      : 0x3ffd3da0  A4      : 0x00000004  A5      : 0x3ffc8448  
+A6      : 0x00000000  A7      : 0x0000028c  A8      : 0x00000318  A9      : 0x3ff9e728  
+A10     : 0x0001d4c0  A11     : 0x00000000  A12     : 0x3ffd4140  A13     : 0x00000000  
+A14     : 0x0001d234  A15     : 0x00000000  SAR     : 0x00000001  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000314  LBEG    : 0x4000c46c  LEND    : 0x4000c477  LCOUNT  : 0xffffffff  
+
+
+Backtrace: 0x400e5c2e:0x3ffd3a40 0x400dee47:0x3ffd3a80 0x400db77d:0x3ffd3d90 0x400dc36a:0x3ffd3e60 0x400dc3b9:0x3ffd3f70 0x400d9440:0x3ffd3fb0 0x4017ac3d:0x3ffd3ff0 0x4017a5a9:0x3ffd4020 0x400d9e8f:0x3ffd4060 0x400d9ffd:0x3ffd40c0 0x400daeea:0x3ffd40f0 0x4008a041:0x3ffd4120
+
+
+
+
+ELF file SHA256: 88548ce51
+
+Rebooting...
+ets Jun  8 2016 00:22:57
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 23 2026 08:46:43[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=35b10h (219920) map[0m
+[0;32mI (161) esp_image: segment 1: paddr=00045b38 vaddr=3ffb0000 size=043e8h ( 17384) load[0m
+[0;32mI (168) esp_image: segment 2: paddr=00049f28 vaddr=40080000 size=060f0h ( 24816) load[0m
+[0;32mI (178) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=ae490h (713872) map[0m
+[0;32mI (422) esp_image: segment 4: paddr=000fe4b8 vaddr=400860f0 size=1281ch ( 75804) load[0m
+[0;32mI (452) esp_image: segment 5: paddr=00110cdc vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (464) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (464) boot: Disabling RNG early entropy source...[0m
+[0;32mI (474) cpu_start: Multicore app[0m
+[0;32mI (483) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (483) cpu_start: Pro cpu start user code[0m
+[0;32mI (483) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (485) app_init: Application information:[0m
+[0;32mI (489) app_init: Project name:     wifi_audio_bot[0m
+[0;32mI (493) app_init: App version:      368c7f7-dirty[0m
+[0;32mI (498) app_init: Compile time:     May 25 2026 09:39:17[0m
+[0;32mI (503) app_init: ELF file SHA256:  88548ce51...[0m
+[0;32mI (507) app_init: ESP-IDF:          v5.5.4[0m
+[0;32mI (511) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (515) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (519) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (523) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (529) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (534) heap_init: At 3FFB8D20 len 000272E0 (156 KiB): DRAM[0m
+[0;32mI (539) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (544) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (550) heap_init: At 4009890C len 000076F4 (29 KiB): IRAM[0m
+[0;32mI (557) spi_flash: detected chip: generic[0m
+[0;32mI (559) spi_flash: flash io: dio[0m
+[0;32mI (563) main_task: Started on CPU0[0m
+[0;32mI (573) main_task: Calling app_main()[0m
+[0;32mI (613) wifi:wifi driver task: 3ffc0d08, prio:23, stack:6656, core=0[0m
+[0;32mI (623) wifi:wifi firmware version: 0947e8b[0m
+[0;32mI (623) wifi:wifi certification version: v7.0[0m
+[0;32mI (623) wifi:config NVS flash: enabled[0m
+[0;32mI (623) wifi:config nano formatting: disabled[0m
+[0;32mI (633) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (633) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (633) wifi:Init management short buffer num: 32[0m
+[0;32mI (643) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (643) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (653) wifi:Init static rx buffer num: 10[0m
+[0;32mI (653) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (663) wifi_init: rx ba win: 6[0m
+[0;32mI (663) wifi_init: accept mbox: 6[0m
+[0;32mI (663) wifi_init: tcpip mbox: 32[0m
+[0;32mI (663) wifi_init: udp mbox: 6[0m
+[0;32mI (673) wifi_init: tcp mbox: 6[0m
+[0;32mI (673) wifi_init: tcp tx win: 5760[0m
+[0;32mI (673) wifi_init: tcp rx win: 5760[0m
+[0;32mI (683) wifi_init: tcp mss: 1440[0m
+[0;32mI (683) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (683) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (693) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (703) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (773) wifi:mode : sta (78:e3:6d:08:fc:6c)[0m
+[0;32mI (773) wifi:enable tsf[0m
+[0;32mI (783) WIFI_BOT: ✅ Opus 解碼器初始化成功 (24kHz)[0m
+[0;33mW (783) i2s_platform: i2s controller 0 has been occupied by i2s_driver[0m
+[0;32mI (793) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (793) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (803) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (813) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (833) wifi:connected with abcd, aid = 6, channel 1, BW20, bssid = 06:ec:d8:c7:16:b8[0m
+[0;32mI (833) wifi:security: WPA2-PSK, phy: bgn, rssi: -32, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (843) wifi:pm start, type: 1[0m
+
+[0;32mI (843) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (923) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1873) esp_netif_handlers: sta ip: 192.168.137.213, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;33mW (1873) websocket_client: `reconnect_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;33mW (1883) websocket_client: `network_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;32mI (1893) websocket_client: Started[0m
+[0;32mI (1933) wifi:<ba-add>idx:0 (ifx:0, 06:ec:d8:c7:16:b8), tid:0, ssn:11, winSize:64[0m
+[0;32mI (2923) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (3963) WIFI_BOT: 🟢 WSS 連線成功！[0m

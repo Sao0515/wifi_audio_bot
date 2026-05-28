@@ -1,0 +1,1040 @@
+Command: D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM8 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\ucl\xiaozhi\wifi_audio_bot\build\wifi_audio_bot.elf D:\ucl\xiaozhi\wifi_audio_bot\build\bootloader\bootloader.elf --force-color -m 'D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py'
+    : DIO
+[0;32mI (39)�ets Jun  8 2016 00:22:57[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time May 23 2026 08:46:43[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v1.0[0m
+[0;32mI (31) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=30330h (197424) map[0m
+[0;32mI (153) esp_image: segment 1: paddr=00040358 vaddr=3ffb0000 size=043e8h ( 17384) load[0m
+[0;32mI (160) esp_image: segment 2: paddr=00044748 vaddr=40080000 size=0b8d0h ( 47312) load[0m
+[0;32mI (179) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=9e904h (649476) map[0m
+[0;32mI (401) esp_image: segment 4: paddr=000ee92c vaddr=4008b8d0 size=0d03ch ( 53308) load[0m
+[0;32mI (422) esp_image: segment 5: paddr=000fb970 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (434) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (434) boot: Disabling RNG early entropy source...[0m
+[0;32mI (445) cpu_start: Multicore app[0m
+[0;32mI (453) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (453) cpu_start: Pro cpu start user code[0m
+[0;32mI (453) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (455) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     wifi_audio_bot[0m
+[0;32mI (463) app_init: App version:      368c7f7-dirty[0m
+[0;32mI (468) app_init: Compile time:     May 25 2026 09:39:17[0m
+[0;32mI (473) app_init: ELF file SHA256:  058f0a0e9...[0m
+[0;32mI (477) app_init: ESP-IDF:          v5.5.4[0m
+[0;32mI (481) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (485) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (489) efuse_init: Chip rev:         v1.0[0m
+[0;32mI (493) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (499) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (504) heap_init: At 3FFB8D10 len 000272F0 (156 KiB): DRAM[0m
+[0;32mI (509) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (515) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (520) heap_init: At 4009890C len 000076F4 (29 KiB): IRAM[0m
+[0;32mI (527) spi_flash: detected chip: generic[0m
+[0;32mI (529) spi_flash: flash io: dio[0m
+[0;32mI (533) main_task: Started on CPU0[0m
+[0;32mI (543) main_task: Calling app_main()[0m
+[0;32mI (583) wifi:wifi driver task: 3ffc0cf8, prio:23, stack:6656, core=0[0m
+[0;32mI (593) wifi:wifi firmware version: 0947e8b[0m
+[0;32mI (593) wifi:wifi certification version: v7.0[0m
+[0;32mI (593) wifi:config NVS flash: enabled[0m
+[0;32mI (593) wifi:config nano formatting: disabled[0m
+[0;32mI (603) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (603) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (613) wifi:Init management short buffer num: 32[0m
+[0;32mI (613) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (613) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (623) wifi:Init static rx buffer num: 10[0m
+[0;32mI (623) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (633) wifi_init: rx ba win: 6[0m
+[0;32mI (633) wifi_init: accept mbox: 6[0m
+[0;32mI (633) wifi_init: tcpip mbox: 32[0m
+[0;32mI (633) wifi_init: udp mbox: 6[0m
+[0;32mI (643) wifi_init: tcp mbox: 6[0m
+[0;32mI (643) wifi_init: tcp tx win: 5760[0m
+[0;32mI (643) wifi_init: tcp rx win: 5760[0m
+[0;32mI (653) wifi_init: tcp mss: 1440[0m
+[0;32mI (653) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (653) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (663) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (673) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (743) wifi:mode : sta (78:e3:6d:08:fc:6c)[0m
+[0;32mI (743) wifi:enable tsf[0m
+[0;33mW (753) i2s_platform: i2s controller 0 has been occupied by i2s_driver[0m
+[0;32mI (763) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (763) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (773) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (773) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (803) wifi:connected with abcd, aid = 7, channel 1, BW20, bssid = 06:ec:d8:c7:16:b8[0m
+[0;32mI (803) wifi:security: WPA2-PSK, phy: bgn, rssi: -41, cipher(pairwise:0x3, group:0x3), pmf:0[0m
+[0;32mI (803) wifi:pm start, type: 1[0m
+
+[0;32mI (803) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (833) wifi:AP's beacon interval = 102400 us, DTIM period = 3[0m
+[0;32mI (1853) esp_netif_handlers: sta ip: 192.168.137.213, mask: 255.255.255.0, gw: 192.168.137.1[0m
+[0;33mW (1853) websocket_client: `reconnect_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;33mW (1863) websocket_client: `network_timeout_ms` is not set, or it is less than or equal to zero, using default time out 10000 (milliseconds)[0m
+[0;32mI (1873) websocket_client: Started[0m
+[0;32mI (1933) wifi:<ba-add>idx:0 (ifx:0, 06:ec:d8:c7:16:b8), tid:0, ssn:13, winSize:64[0m
+[0;32mI (3043) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (4203) WIFI_BOT: 🟢 WSS 連線成功！[0m
+[0;33mW (9763) WIFI_BOT: 🔄 準備錄音：正在建立全新的乾淨連線...[0m
+[0;32mI (10563) websocket_client: Started[0m
+[0;32mI (11703) esp-x509-crt-bundle: Certificate validated[0m
+[0;32mI (13173) WIFI_BOT: 🟢 WSS 連線成功！[0m
+[0;32mI (13263) WIFI_BOT: 🎤 開始錄音 (發送 type: listen 指令)[0m
+[0;32mI (19233) WIFI_BOT: ⏹️ 停止錄音 (發送 state: stop 指令)[0m
+[0;32mI (31263) WIFI_BOT: 📥 收到伺服器訊息: TTS_BEGIN[0m
+[0;32mI (31263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 14 bytes[0m
+[0;32mI (31263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B E4 C1 36 EC C5 8D[0m
+[0;32mI (31273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 16 bytes[0m
+[0;32mI (31273) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 72 27 E1 44 EA[0m
+[0;32mI (31283) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (31283) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (31293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (31303) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (31313) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (31313) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (31323) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (31323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (31333) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (31333) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (31343) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (31353) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 02 DB C7 07 19 50[0m
+[0;32mI (31363) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (31363) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 1A 44 9A FA 02 D3 E6[0m
+[0;32mI (31373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (31373) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 85 9D 53 0B 7D A9[0m
+[0;32mI (31383) WIFI_BOT: 📦 收到二進位音訊封包，長度: 22 bytes[0m
+[0;32mI (31383) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 58 A3 FA 10 B6 2E[0m
+[0;32mI (31393) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (31403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E 7E D8 CA EC E5 24[0m
+[0;32mI (31413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (31413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 0A 51 22 79 5D 13[0m
+[0;32mI (31423) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (31423) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 50 00 00 16 CB EA[0m
+[0;32mI (31433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (31433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 BF F3 D0 79 1B AB[0m
+[0;32mI (31443) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (31453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 8A D8 50 E6 12 81[0m
+[0;32mI (31463) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (31463) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8F 85 8A B8 DF 68 AD[0m
+[0;32mI (31473) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (31473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 AF D3 02 B2 15 91[0m
+[0;32mI (31493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (31493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 46 2E FA D8 1C 44[0m
+[0;32mI (31513) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (31513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 89 BE 1C 8A 38 81 AE[0m
+[0;32mI (31533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (31533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 82 2E 82 78 17 A1 E0[0m
+[0;32mI (31553) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (31553) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 DA 75 01 BE 41 5E[0m
+[0;32mI (31573) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (31573) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 B7 99 A2 84 43 85[0m
+[0;32mI (31593) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (31593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 45 30 E2 BB C1 1F[0m
+[0;32mI (31613) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (31613) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 C0 74 C3 A5 C8 54[0m
+[0;32mI (31633) WIFI_BOT: 📦 收到二進位音訊封包，長度: 49 bytes[0m
+[0;32mI (31633) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 D6 CD 2D CA 81 96[0m
+[0;32mI (31653) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (31653) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 14 0D 4E 55 0E 3A[0m
+[0;32mI (31673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (31673) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AD EE FF 6D AB 4E 2D[0m
+[0;32mI (31683) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (31693) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8D 62 81 3E DA EC 4B[0m
+[0;32mI (31703) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (31703) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 5F DA CB 79 7B 31[0m
+[0;32mI (31723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (31723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 97 40 2F 6B B4 09[0m
+[0;32mI (31743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (31743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 03 09 C1 83 25 63 92[0m
+[0;32mI (31763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 32 bytes[0m
+[0;32mI (31763) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 02 09 C1 C5 6A 76 46[0m
+[0;32mI (31783) WIFI_BOT: 📦 收到二進位音訊封包，長度: 34 bytes[0m
+[0;32mI (31783) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 14 E0 C7 1A 42 77 39[0m
+[0;32mI (31803) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (31803) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 12 4A 96 64 29 7F 87[0m
+[0;32mI (31823) WIFI_BOT: 📦 收到二進位音訊封包，長度: 30 bytes[0m
+[0;32mI (31823) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 25 8F D2 08 AD 5D[0m
+[0;32mI (31843) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (31843) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E F8 93 60 2A EE AE[0m
+[0;32mI (31863) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (31863) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 35 1C 36 27 B6 9E[0m
+[0;32mI (31883) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (31883) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E 29 6B CD F1 C0 56[0m
+[0;32mI (31903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (31903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2F BF 7C 5B 07[0m
+[0;32mI (31923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (31923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2F B9 DD D1 07[0m
+[0;32mI (31943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (31943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C E4 DA 07 0E D0 01[0m
+[0;32mI (31963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (31963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 60 05 58 46 C9 DC[0m
+[0;32mI (31983) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (31983) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 55 F4 A7 8A 03 BB[0m
+[0;32mI (32003) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (32003) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 01 7C 6A EB D0 48 42[0m
+[0;32mI (32023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 22 bytes[0m
+[0;32mI (32023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 10 E9 7D 3B 6D DA 5A[0m
+[0;32mI (32043) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (32043) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 09 40 21 AE 09 1F CB[0m
+[0;32mI (32053) WIFI_BOT: 📦 收到二進位音訊封包，長度: 20 bytes[0m
+[0;32mI (32053) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32073) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (32073) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32093) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32093) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32113) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32113) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32133) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32133) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32153) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32153) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32173) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32173) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32193) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32193) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32213) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32213) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32223) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32233) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32253) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32253) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32283) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32283) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32303) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32303) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32323) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32343) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32343) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32363) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32363) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32383) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32383) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32403) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32453) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32473) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32513) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32553) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32553) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32573) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32573) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32583) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32603) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32603) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32623) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32633) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32643) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32643) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32663) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32683) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (32683) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (32703) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (32703) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 00 2B 42 AE 6F C6 19[0m
+[0;32mI (32723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (32723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 2C 92 40 03 93 36 B8[0m
+[0;32mI (32743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (32743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0A 6E FF 46 4B 2F E9[0m
+[0;32mI (32763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (32763) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 53 22 48 8E FA 25[0m
+[0;32mI (32783) WIFI_BOT: 📦 收到二進位音訊封包，長度: 22 bytes[0m
+[0;32mI (32783) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 5F F8 2D 3B FC B3[0m
+[0;32mI (32793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (32793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 0A 57 54 30 48 DD[0m
+[0;32mI (32813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (32813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 1C D2 53 35 67 3A[0m
+[0;32mI (32833) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (32833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 DA 78 BD AC B5 ED[0m
+[0;32mI (32853) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (32853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 D0 E9 6A BF 77 C7[0m
+[0;32mI (32873) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (32873) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 92 9D 66 B8 4D F7 2A[0m
+[0;32mI (32903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (32903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 B2 B5 18 3E 50 E0[0m
+[0;32mI (32923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (32923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 10 DE 56 E5 24 C1[0m
+[0;32mI (32943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (32943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 84 9C B5 3C 40 8E[0m
+[0;32mI (32963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (32963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 96 99 89 16 EB 1B[0m
+[0;32mI (32983) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (32983) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 56 26 75 91 A3 81[0m
+[0;32mI (33003) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (33003) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 0B 1D A3 C6 C9 EB[0m
+[0;32mI (33023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (33023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AA B7 D0 D2 57 3A 69[0m
+[0;32mI (33033) WIFI_BOT: 📦 收到二進位音訊封包，長度: 60 bytes[0m
+[0;32mI (33033) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A8 D6 9B 00 4B CD 26[0m
+[0;32mI (33053) WIFI_BOT: 📦 收到二進位音訊封包，長度: 52 bytes[0m
+[0;32mI (33053) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A4 C4 82 17 E9 CA 9C[0m
+[0;32mI (33073) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (33073) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 A6 39 79 6E AE 54[0m
+[0;32mI (33103) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (33103) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 82 24 DE 6B 91 AE F1[0m
+[0;32mI (33123) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (33123) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 1D AB F8 AA 3E CA[0m
+[0;32mI (33143) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (33143) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 BB 54 F5 93 71 C8 1B[0m
+[0;32mI (33153) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (33153) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B9 A1 F1 4A 30 0A A8[0m
+[0;32mI (33173) WIFI_BOT: 📦 收到二進位音訊封包，長度: 32 bytes[0m
+[0;32mI (33173) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 62 88 35 6E 2A 53[0m
+[0;32mI (33203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (33203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AF A5 42 0C 7A 34 9E[0m
+[0;32mI (33213) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (33213) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AB 61 E6 72 6F CF 5A[0m
+[0;32mI (33243) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (33243) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AC 6F 29 AB 39 8C A1[0m
+[0;32mI (33253) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (33253) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AB C6 2C 42 E5 77 67[0m
+[0;32mI (33273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (33283) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AE 0E E4 97 A6 F6 FA[0m
+[0;32mI (33303) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (33303) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A5 09 52 FE D4 83 47[0m
+[0;32mI (33323) WIFI_BOT: 📦 收到二進位音訊封包，長度: 49 bytes[0m
+[0;32mI (33323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A6 D4 48 84 D7 42 7E[0m
+[0;32mI (33343) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (33343) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 45 4C 28 68 1A 21[0m
+[0;32mI (33363) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (33363) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 63 29 99 59 D5 0F[0m
+[0;32mI (33383) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (33383) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AF C2 89 FB BC 17 E7[0m
+[0;32mI (33403) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (33403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AD 89 6B D8 E1 19 65[0m
+[0;32mI (33423) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33423) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 26 CE 5C 4B FE C2[0m
+[0;32mI (33443) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33443) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 D7 15 21 12 80 D4[0m
+[0;32mI (33463) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (33463) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 E8 8D B7 3D DF AE[0m
+[0;32mI (33483) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (33483) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 D5 FE A6 A5 6F BF[0m
+[0;32mI (33513) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (33513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 9F C0 56 E8 A2 67[0m
+[0;32mI (33533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (33533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 95 42 B3 3A 61 C1 52[0m
+[0;32mI (33553) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (33553) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 D4 28 3D 7A EF 4F[0m
+[0;32mI (33573) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (33573) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 E3 4E 54 80 B2 F5[0m
+[0;32mI (33593) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (33593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 BF 90 AA 0E 05 BA 5E[0m
+[0;32mI (33613) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (33613) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 95 C1 F8 9A 13 2F F5[0m
+[0;32mI (33633) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33633) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 95 3B C7 24 CD 66 1D[0m
+[0;32mI (33663) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (33663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 31 A3 14 4D 4E F3[0m
+[0;32mI (33673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (33683) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8F 20 06 FC 82 FE C5[0m
+[0;32mI (33703) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (33703) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 82 E2 27 E5 72 2E C8[0m
+[0;32mI (33723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (33723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 56 09 50 CB 5C 3C[0m
+[0;32mI (33743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (33743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 DA A6 4B 87 B1 86[0m
+[0;32mI (33763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33763) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 B2 27 F1 69 4B 4A[0m
+[0;32mI (33773) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33773) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 62 9D 99 52 8E 6D[0m
+[0;32mI (33793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (33793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 A2 94 2F 4F 46 B2[0m
+[0;32mI (33813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (33813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AC 64 71 3B F3 0A 63[0m
+[0;32mI (33833) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (33833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A8 F7 88 6C 24 5C F4[0m
+[0;32mI (33853) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (33853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A5 E6 EE B8 B4 1C 41[0m
+[0;32mI (33873) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (33873) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 22 73 3B 34 67 D3[0m
+[0;32mI (33893) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33893) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 B2 72 D3 DB 82 66[0m
+[0;32mI (33923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (33923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 0F 49 5C E7 8C 7E[0m
+[0;32mI (33933) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (33933) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 E7 A4 1D 10 C3 B0[0m
+[0;32mI (33963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (33963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 90 A4 36 89 56 36 4A[0m
+[0;32mI (33973) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (33973) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 82 28 36 E0 25 67 19[0m
+[0;32mI (33993) WIFI_BOT: 📦 收到二進位音訊封包，長度: 51 bytes[0m
+[0;32mI (33993) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A4 8E C8 DC ED 1A 25[0m
+[0;32mI (34013) WIFI_BOT: 📦 收到二進位音訊封包，長度: 51 bytes[0m
+[0;32mI (34013) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AB 37 FC CA 42 19 35[0m
+[0;32mI (34033) WIFI_BOT: 📦 收到二進位音訊封包，長度: 53 bytes[0m
+[0;32mI (34033) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A9 D6 38 6F C6 EB B1[0m
+[0;32mI (34053) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (34053) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AD 7A 21 DA 84 91 9F[0m
+[0;32mI (34073) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (34073) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 9C 31 8E AE 13 C5[0m
+[0;32mI (34083) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (34083) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 AB 74 AD E3 4E F2[0m
+[0;32mI (34113) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (34113) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 5F 82 F6 2C AA FA[0m
+[0;32mI (34123) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34123) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 EB AD 79 82 DC 60[0m
+[0;32mI (34143) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (34143) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 A6 E7 81 5B 58 25[0m
+[0;32mI (34163) WIFI_BOT: 📦 收到二進位音訊封包，長度: 32 bytes[0m
+[0;32mI (34163) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 22 4B 8F 7F A6 E4[0m
+[0;32mI (34183) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (34183) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 05 C0 46 7C B4 8B A8[0m
+[0;32mI (34203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (34203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 BC 0D DC AB 5D F0[0m
+[0;32mI (34223) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (34223) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8F 6C D3 37 27 5C 1C[0m
+[0;32mI (34243) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (34243) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 90 DC 43 F3 8A CE 4E[0m
+[0;32mI (34263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (34263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 4D C6 F7 E7 11 5F[0m
+[0;32mI (34273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (34273) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 36 65 28 3F BA 14[0m
+[0;32mI (34293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (34293) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 9E 3B E0 89 41 59[0m
+[0;32mI (34313) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34313) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 1B 81 08 97 0D 21[0m
+[0;32mI (34333) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (34333) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 A4 85 0A 69 C8 4E[0m
+[0;32mI (34353) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (34353) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 96 76 70 C5 9C 2A C4[0m
+[0;32mI (34373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (34373) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 BC 88 20 9E 94 66[0m
+[0;32mI (34393) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (34393) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 92 F6 CE F8 BC 44 D2[0m
+[0;32mI (34413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 B5 F8 2C 82 4A 20[0m
+[0;32mI (34433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 95 D2 27 DD 13 00 A4[0m
+[0;32mI (34443) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (34443) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 95 AD A4 55 7E D6 DA[0m
+[0;32mI (34463) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34463) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 6C 8B 2F 49 3F DF[0m
+[0;32mI (34483) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (34483) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 CD 56 F7 A1 59 B2[0m
+[0;32mI (34503) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (34503) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 A3 BF DC DE CC 62[0m
+[0;32mI (34523) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (34523) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 40 67 05 8A 8D FD[0m
+[0;32mI (34543) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34543) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 0F D3 6E 75 AB 47[0m
+[0;32mI (34563) WIFI_BOT: 📦 收到二進位音訊封包，長度: 49 bytes[0m
+[0;32mI (34563) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AA AF 7D A7 DE 3D D2[0m
+[0;32mI (34573) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (34583) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A3 60 F4 8D D0 6F CB[0m
+[0;32mI (34593) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (34593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 9E 9F 71 DC FE 38 48[0m
+[0;32mI (34613) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (34613) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 9E 47 4B 06 94 EE B8[0m
+[0;32mI (34633) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (34633) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 9D 0A 97 75 61 9D FA[0m
+[0;32mI (34653) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (34653) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 BD F3 F6 41 98 0A EA[0m
+[0;32mI (34673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (34673) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 91 A9 0A 85 BD 92 C0[0m
+[0;32mI (34693) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (34693) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 92 98 BF 5F 39 3D B8[0m
+[0;32mI (34713) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (34713) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 92 69 1B 04 7D 07 57[0m
+[0;32mI (34733) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (34733) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 92 93 85 E8 86 4D 06[0m
+[0;32mI (34753) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (34753) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 D2 AD AF 0A 4D 92[0m
+[0;32mI (34763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (34763) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8D 59 1F 87 B0 CF 9E[0m
+[0;32mI (34783) WIFI_BOT: 📦 收到二進位音訊封包，長度: 30 bytes[0m
+[0;32mI (34783) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 2C BE EC AE D2 0A 15[0m
+[0;32mI (34803) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (34803) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 1A 99 16 13 46 C0 74[0m
+[0;32mI (34823) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (34823) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 11 BF 6C 3C 39 60 E0[0m
+[0;32mI (34843) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (34843) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 35 3E 4E B0 4B 02[0m
+[0;32mI (34863) WIFI_BOT: 📦 收到二進位音訊封包，長度: 30 bytes[0m
+[0;32mI (34863) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 25 44 AE B3 36[0m
+[0;32mI (34883) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (34883) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2C 7E C7 A8 F8[0m
+[0;32mI (34913) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (34913) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 70 06 B0 C8 3A[0m
+[0;32mI (34923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 34 bytes[0m
+[0;32mI (34923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 51 5F 4D C6 54 37[0m
+[0;32mI (34943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (34943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 13 72 6E D9 79 4E DA[0m
+[0;32mI (34963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (34963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 56 9E 3C C6 A5 3F[0m
+[0;32mI (34983) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (34983) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8C AE 2D 60 D2 0C 59[0m
+[0;32mI (35003) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (35003) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 99 D2 17 57 E8 E8[0m
+[0;32mI (35023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (35023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 0B 68 75 DF 1F 7A[0m
+[0;32mI (35043) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (35043) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 4A 5E A7 DE EC 3E[0m
+[0;32mI (35063) WIFI_BOT: 📦 收到二進位音訊封包，長度: 50 bytes[0m
+[0;32mI (35063) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 14 CA 12 B0 2D F7[0m
+[0;32mI (35083) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (35083) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 F3 54 E2 A0 A6 98[0m
+[0;32mI (35093) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (35093) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 CD B3 6A B4 6A 0C[0m
+[0;32mI (35113) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (35113) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 11 D4 14 1A B4 04[0m
+[0;32mI (35133) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (35133) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 91 A4 28 8B E2 98 97[0m
+[0;32mI (35153) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (35153) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 44 CD 71 38 F6 BB[0m
+[0;32mI (35173) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (35173) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 37 49 1D 47 71 44[0m
+[0;32mI (35193) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (35193) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 A4 11 9B 65 AA 16[0m
+[0;32mI (35213) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (35213) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 15 57 70 18 8F 65[0m
+[0;32mI (35233) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (35233) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B1 C3 AC 66 00 88 AA[0m
+[0;32mI (35253) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35253) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 56 97 32 6F AB 45[0m
+[0;32mI (35273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (35273) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AE 02 A0 62 65 E3 11[0m
+[0;32mI (35293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (35293) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 13 FD DF 74 41 65[0m
+[0;32mI (35303) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35303) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B1 60 79 98 B4 2E 23[0m
+[0;32mI (35323) WIFI_BOT: 📦 收到二進位音訊封包，長度: 49 bytes[0m
+[0;32mI (35323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AB 0B 68 DD FA 15 5A[0m
+[0;32mI (35343) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (35343) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A6 6F 21 C1 19 68 BF[0m
+[0;32mI (35363) WIFI_BOT: 📦 收到二進位音訊封包，長度: 52 bytes[0m
+[0;32mI (35363) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A8 68 3A 27 5D 48 AE[0m
+[0;32mI (35383) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (35383) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AB CE FE 52 3B 4D 58[0m
+[0;32mI (35403) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 DE 5E 6B A7 72 10[0m
+[0;32mI (35423) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (35423) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 9E 69 42 D4 D1 E8[0m
+[0;32mI (35433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (35443) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 AC AA 84 02 42 43[0m
+[0;32mI (35453) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (35453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 8F 6E E4 09 AF FC[0m
+[0;32mI (35473) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (35473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 85 6D E1 86 DD 12 9A[0m
+[0;32mI (35493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (35493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 85 55 E2 2D 73 C4 48[0m
+[0;32mI (35513) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (35513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 72 1B E0 E7 FF EE[0m
+[0;32mI (35533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 DF F8 87 B2 76 17[0m
+[0;32mI (35553) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35553) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 2F 04 45 C6 18 43[0m
+[0;32mI (35573) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (35573) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 D2 0F E0 D4 5A D1[0m
+[0;32mI (35593) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (35593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 80 B5 68 E2 CE 37[0m
+[0;32mI (35603) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (35613) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 B9 DD 4D 87 0F 35[0m
+[0;32mI (35623) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (35623) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A9 3B 18 AD 71 BD 0A[0m
+[0;32mI (35643) WIFI_BOT: 📦 收到二進位音訊封包，長度: 52 bytes[0m
+[0;32mI (35643) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A4 91 80 2F 4A 7A F4[0m
+[0;32mI (35663) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (35663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 5F C5 EA 4D DA 44[0m
+[0;32mI (35683) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (35683) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 97 DA E5 02 C0 8F[0m
+[0;32mI (35703) WIFI_BOT: 📦 收到二進位音訊封包，長度: 30 bytes[0m
+[0;32mI (35703) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 03 09 D6 C2 53 B6 A0[0m
+[0;32mI (35723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (35723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 1B 16 ED F5 F5 F5 39[0m
+[0;32mI (35743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (35743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 11 F9 AD 6F E3 96 4E[0m
+[0;32mI (35763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (35763) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 35 3E BC DB F5 DE[0m
+[0;32mI (35773) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (35783) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E 29 6C 44 70 98 41[0m
+[0;32mI (35793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (35793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2F 0E AA AB E5[0m
+[0;32mI (35813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (35813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 36 AB A3 83 2F[0m
+[0;32mI (35833) WIFI_BOT: 📦 收到二進位音訊封包，長度: 34 bytes[0m
+[0;32mI (35833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2E 40 BA 27 A9[0m
+[0;32mI (35853) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (35853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 30 2F B1 C8 F3[0m
+[0;32mI (35873) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (35873) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C EC B2 11 72 39 BF[0m
+[0;32mI (35903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (35903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 5C 93 EC 9A 23 8C[0m
+[0;32mI (35913) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (35913) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 17 7A 7D 60 A7 4F[0m
+[0;32mI (35943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (35943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 47 3D C2 33 5A 37[0m
+[0;32mI (35953) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (35953) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 39 20 BE 04 34 81[0m
+[0;32mI (35973) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (35973) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 02 31 02 D4 CE 8C 27[0m
+[0;32mI (35993) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (35993) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D B0 9B 53 EE 75 37[0m
+[0;32mI (36013) WIFI_BOT: 📦 收到二進位音訊封包，長度: 20 bytes[0m
+[0;32mI (36013) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 20 bytes[0m
+[0;32mI (36023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36043) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36043) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36063) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36063) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36083) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36083) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36103) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36103) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36123) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36123) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36143) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36143) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36163) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36163) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36183) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36183) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36213) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36213) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36233) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36233) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36253) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36253) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36273) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36293) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36313) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36313) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36333) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36333) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36353) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36353) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36373) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36383) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36393) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36403) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36423) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36423) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36443) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36443) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36463) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36463) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36483) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36483) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36503) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36503) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36523) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36523) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36543) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36543) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36553) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36563) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36583) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36583) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36593) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36593) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36613) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36613) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36633) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36633) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36653) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (36653) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (36673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (36673) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 00 2B 42 9E 82 7E 65[0m
+[0;32mI (36693) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (36693) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 2C 92 40 16 7F 29 6A[0m
+[0;32mI (36713) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (36713) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0A 8C AE C4 69 69 77[0m
+[0;32mI (36723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (36723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 39 D2 D7 D0 6A 76[0m
+[0;32mI (36743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 30 bytes[0m
+[0;32mI (36743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 76 4A 54 0E 6C AD[0m
+[0;32mI (36763) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (36773) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 00 DF 24 64 9C C9 06[0m
+[0;32mI (36783) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (36783) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 A8 EE 26 E2 63 BC[0m
+[0;32mI (36803) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (36803) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 80 EE 9E D2 D8 53[0m
+[0;32mI (36823) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (36823) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 91 76 98 3A 8E D9 4F[0m
+[0;32mI (36843) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (36843) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 C8 A6 B3 0C BC 25[0m
+[0;32mI (36863) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (36863) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 D7 B2 50 FF 59 C7[0m
+[0;32mI (36883) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (36883) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 D7 C2 28 EF DA DB[0m
+[0;32mI (36903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (36903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 94 0F 3C 92 9F BA[0m
+[0;32mI (36923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (36923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 BE B7 44 E6 3A 1E 4C[0m
+[0;32mI (36943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (36943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 DC 06 D6 83 96 77[0m
+[0;32mI (36963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (36963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 2D 2D 51 F2 64 A4[0m
+[0;32mI (36973) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (36973) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 F9 DD 82 FD 75 8F[0m
+[0;32mI (36993) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (36993) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 94 C1 C1 D3 D6 6C 1F[0m
+[0;32mI (37013) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (37013) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 93 1B B2 CA 6B 38 76[0m
+[0;32mI (37033) WIFI_BOT: 📦 收到二進位音訊封包，長度: 47 bytes[0m
+[0;32mI (37033) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 45 9D 69 39 99 8C[0m
+[0;32mI (37053) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (37053) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 24 29 B5 B1 D8 58[0m
+[0;32mI (37073) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (37073) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 C2 64 35 FF B5 55[0m
+[0;32mI (37093) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (37093) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 C2 43 68 EB D9 1E[0m
+[0;32mI (37113) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (37113) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 A3 D2 92 91 64 B1[0m
+[0;32mI (37133) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (37133) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 CD B8 F7 D8 87 9C[0m
+[0;32mI (37153) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (37153) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 8D 46 52 E7 0A 53[0m
+[0;32mI (37163) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (37173) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AF A3 63 84 67 B6 F3[0m
+[0;32mI (37183) WIFI_BOT: 📦 收到二進位音訊封包，長度: 55 bytes[0m
+[0;32mI (37183) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A9 3D F2 1A DC CA 70[0m
+[0;32mI (37203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (37203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A4 AD 7E 9D FC 75 86[0m
+[0;32mI (37223) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (37223) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 8B C3 2C D7 19 84 4E[0m
+[0;32mI (37243) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (37243) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 89 71 E1 F3 B6 EC 72[0m
+[0;32mI (37263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (37263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 87 3C 44 06 F5 7A 9A[0m
+[0;32mI (37283) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (37283) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 86 C6 5C F7 D9 B8 F1[0m
+[0;32mI (37303) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (37303) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 11 B1 2C F8 34 FA 38[0m
+[0;32mI (37323) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (37323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 35 3E 50 2D E2 CA[0m
+[0;32mI (37343) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (37343) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E C6 6B AB 4C 38 01[0m
+[0;32mI (37363) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (37363) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 36 82 AA FF B4[0m
+[0;32mI (37373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (37383) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 36 95 89 70 E5[0m
+[0;32mI (37403) WIFI_BOT: 📦 收到二進位音訊封包，長度: 33 bytes[0m
+[0;32mI (37403) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 25 45 DE 7F 63[0m
+[0;32mI (37413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (37413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2F BA 38 BB AA[0m
+[0;32mI (37433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (37433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 33 EA C2 49 73[0m
+[0;32mI (37453) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (37453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 59 5F 46 07 21[0m
+[0;32mI (37473) WIFI_BOT: 📦 收到二進位音訊封包，長度: 22 bytes[0m
+[0;32mI (37473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 09 DC 43 64 0C 21[0m
+[0;32mI (37493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 22 bytes[0m
+[0;32mI (37493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B FF 7F 02 53 01 02[0m
+[0;32mI (37513) WIFI_BOT: 📦 收到二進位音訊封包，長度: 18 bytes[0m
+[0;32mI (37513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0A 79 B9 2C CD F3 B5[0m
+[0;32mI (37533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 25 bytes[0m
+[0;32mI (37533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 00 79 0C D0 73 18 01[0m
+[0;32mI (37543) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (37553) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 28 C0 C0 31 38 3C 73[0m
+[0;32mI (37563) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (37563) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C5 34 FA C0[0m
+[0;32mI (37583) WIFI_BOT: 📦 收到二進位音訊封包，長度: 20 bytes[0m
+[0;32mI (37583) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37603) WIFI_BOT: 📦 收到二進位音訊封包，長度: 18 bytes[0m
+[0;32mI (37603) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37623) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37623) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37643) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37643) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37663) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37683) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37683) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37703) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37703) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37723) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37723) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37743) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37743) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37753) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37753) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37773) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37773) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37833) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37853) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37873) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37873) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37893) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37893) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37913) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37913) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37933) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37933) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37953) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37953) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37973) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37973) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (37983) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (37993) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38003) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38013) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38043) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38043) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38063) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38063) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38083) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38083) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38103) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38103) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38123) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38123) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38143) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38143) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38163) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38163) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38183) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38183) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38223) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (38223) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (38233) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (38243) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 E0 3E E1 B8 6C C1[0m
+[0;32mI (38263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (38263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 01 7C C9 E2 A9 93 7C[0m
+[0;32mI (38273) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (38273) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 17 1F 87 6D 3C A7 82[0m
+[0;32mI (38293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 26 bytes[0m
+[0;32mI (38293) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0A CC 2C 45 9F 43 BD[0m
+[0;32mI (38313) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (38323) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 39 C4 45 00 68 D2[0m
+[0;32mI (38333) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (38333) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 7F 18 CC D7 C8 E2[0m
+[0;32mI (38353) WIFI_BOT: 📦 收到二進位音訊封包，長度: 43 bytes[0m
+[0;32mI (38353) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 63 7B FB 10 C0 5B[0m
+[0;32mI (38373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 52 bytes[0m
+[0;32mI (38373) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A1 C6 0A 1F CB 1F 2A[0m
+[0;32mI (38393) WIFI_BOT: 📦 收到二進位音訊封包，長度: 55 bytes[0m
+[0;32mI (38393) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B0 AA 57 AB 85 2B 5F[0m
+[0;32mI (38413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (38413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 09 EB 10 CC CE 4F[0m
+[0;32mI (38433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (38433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B4 F1 87 AC EE 4B 19[0m
+[0;32mI (38453) WIFI_BOT: 📦 收到二進位音訊封包，長度: 35 bytes[0m
+[0;32mI (38453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B3 98 8A B2 A1 A8 E7[0m
+[0;32mI (38463) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (38473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B1 F4 CA 0F A5 CD 5E[0m
+[0;32mI (38493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (38493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 2F 9B 7B 7C 83 3F[0m
+[0;32mI (38503) WIFI_BOT: 📦 收到二進位音訊封包，長度: 58 bytes[0m
+[0;32mI (38503) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 48 90 80 DC CD EB[0m
+[0;32mI (38533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (38533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 B6 20 1D E3 17 20[0m
+[0;32mI (38543) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (38543) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B8 97 4C 13 E4 A2 BB[0m
+[0;32mI (38563) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (38563) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 83 1D 38 CF 83 C7[0m
+[0;32mI (38583) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (38583) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A8 D6 C7 94 79 78 D8[0m
+[0;32mI (38603) WIFI_BOT: 📦 收到二進位音訊封包，長度: 49 bytes[0m
+[0;32mI (38603) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 9E CF 5B 38 54 6A 6F[0m
+[0;32mI (38623) WIFI_BOT: 📦 收到二進位音訊封包，長度: 50 bytes[0m
+[0;32mI (38623) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AF 20 D1 9F EA 0C 2B[0m
+[0;32mI (38643) WIFI_BOT: 📦 收到二進位音訊封包，長度: 46 bytes[0m
+[0;32mI (38643) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B1 61 CB B9 A7 08 F0[0m
+[0;32mI (38663) WIFI_BOT: 📦 收到二進位音訊封包，長度: 50 bytes[0m
+[0;32mI (38663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 83 F8 ED 9E FB A8 39[0m
+[0;32mI (38673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 34 bytes[0m
+[0;32mI (38673) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 85 3F 8D 24 03 D5 72[0m
+[0;32mI (38693) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (38693) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 96 2E 9A F0 E7 70 5F[0m
+[0;32mI (38713) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (38713) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 96 50 AB B7 2C AB 5B[0m
+[0;32mI (38733) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (38733) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 96 83 24 D7 32 B8 A6[0m
+[0;32mI (38753) WIFI_BOT: 📦 收到二進位音訊封包，長度: 44 bytes[0m
+[0;32mI (38753) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 84 E1 7C D3 6F 32 A1[0m
+[0;32mI (38773) WIFI_BOT: 📦 收到二進位音訊封包，長度: 36 bytes[0m
+[0;32mI (38773) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B9 50 9E 50 C6 D3 15[0m
+[0;32mI (38793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (38793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 A0 CB 7A 18 BC 72[0m
+[0;32mI (38813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (38813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 A2 EC FF 94 A5 55[0m
+[0;32mI (38823) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (38833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B1 E1 4C B1 F3 A2 CD[0m
+[0;32mI (38853) WIFI_BOT: 📦 收到二進位音訊封包，長度: 45 bytes[0m
+[0;32mI (38853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AD F9 72 B1 1D 29 EC[0m
+[0;32mI (38863) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (38863) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A9 A2 5D F2 90 24 FA[0m
+[0;32mI (38903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 51 bytes[0m
+[0;32mI (38903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AD A0 3B 8C ED F3 07[0m
+[0;32mI (38923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (38923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B2 B7 7D 21 F2 D3 AA[0m
+[0;32mI (38933) WIFI_BOT: 📦 收到二進位音訊封包，長度: 39 bytes[0m
+[0;32mI (38933) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 0C 7A 39 48 F8 0E[0m
+[0;32mI (38953) WIFI_BOT: 📦 收到二進位音訊封包，長度: 40 bytes[0m
+[0;32mI (38953) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B6 E3 5A 5C 0B F9 95[0m
+[0;32mI (38973) WIFI_BOT: 📦 收到二進位音訊封包，長度: 41 bytes[0m
+[0;32mI (38973) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 C1 BC 3D 97 2F 1E[0m
+[0;32mI (38993) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (38993) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B7 72 80 1B A6 5E A1[0m
+[0;32mI (39013) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (39013) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 B5 A1 67 E9 6E 69 A5[0m
+[0;32mI (39033) WIFI_BOT: 📦 收到二進位音訊封包，長度: 48 bytes[0m
+[0;32mI (39033) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 AC 9E 96 14 97 43 B6[0m
+[0;32mI (39053) WIFI_BOT: 📦 收到二進位音訊封包，長度: 52 bytes[0m
+[0;32mI (39053) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 A4 A5 93 37 71 38 35[0m
+[0;32mI (39073) WIFI_BOT: 📦 收到二進位音訊封包，長度: 38 bytes[0m
+[0;32mI (39073) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 81 AF 74 52 87 79 43[0m
+[0;32mI (39093) WIFI_BOT: 📦 收到二進位音訊封包，長度: 42 bytes[0m
+[0;32mI (39093) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 89 05 8A 12 C0 24 E8[0m
+[0;32mI (39103) WIFI_BOT: 📦 收到二進位音訊封包，長度: 37 bytes[0m
+[0;32mI (39113) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 80 75 E3 A8 46 EB 94[0m
+[0;32mI (39123) WIFI_BOT: 📦 收到二進位音訊封包，長度: 34 bytes[0m
+[0;32mI (39123) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 86 CC 6D 71 FE 22 7E[0m
+[0;32mI (39143) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (39143) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 11 4E B1 57 41 09 34[0m
+[0;32mI (39163) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (39163) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0F 35 3E BE 70 FA F8[0m
+[0;32mI (39183) WIFI_BOT: 📦 收到二進位音訊封包，長度: 31 bytes[0m
+[0;32mI (39183) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0E 29 6B DD 00 6D DC[0m
+[0;32mI (39203) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (39203) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2E B9 55 22 66[0m
+[0;32mI (39223) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (39223) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 25 3D 83 94 E1[0m
+[0;32mI (39243) WIFI_BOT: 📦 收到二進位音訊封包，長度: 32 bytes[0m
+[0;32mI (39243) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 2C 6E 51 AC 7D[0m
+[0;32mI (39263) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (39263) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 22 78 3D 44 18 68[0m
+[0;32mI (39283) WIFI_BOT: 📦 收到二進位音訊封包，長度: 23 bytes[0m
+[0;32mI (39283) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 30 90 56 61 19[0m
+[0;32mI (39293) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (39293) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 54 0B 94 E3 78[0m
+[0;32mI (39313) WIFI_BOT: 📦 收到二進位音訊封包，長度: 28 bytes[0m
+[0;32mI (39313) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 1F 37 4C 22 A2 B3[0m
+[0;32mI (39333) WIFI_BOT: 📦 收到二進位音訊封包，長度: 27 bytes[0m
+[0;32mI (39333) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0D 39 63 DA 7A F5 39[0m
+[0;32mI (39353) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (39353) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0C 23 E0 36 1E F3 57[0m
+[0;32mI (39373) WIFI_BOT: 📦 收到二進位音訊封包，長度: 21 bytes[0m
+[0;32mI (39373) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 0B 4E A6 35 F4 94 E8[0m
+[0;32mI (39393) WIFI_BOT: 📦 收到二進位音訊封包，長度: 18 bytes[0m
+[0;32mI (39393) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 09 94 F9 97 58 1E 0F[0m
+[0;32mI (39413) WIFI_BOT: 📦 收到二進位音訊封包，長度: 29 bytes[0m
+[0;32mI (39413) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 09 C4 60 38 0D 5C D1[0m
+[0;32mI (39433) WIFI_BOT: 📦 收到二進位音訊封包，長度: 24 bytes[0m
+[0;32mI (39433) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 04 4D C0 05 7A 80 AE[0m
+[0;32mI (39453) WIFI_BOT: 📦 收到二進位音訊封包，長度: 20 bytes[0m
+[0;32mI (39453) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 09 40 34 50 C1 97 28[0m
+[0;32mI (39473) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (39473) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39493) WIFI_BOT: 📦 收到二進位音訊封包，長度: 19 bytes[0m
+[0;32mI (39493) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39503) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39513) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39533) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39533) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39543) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39543) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39563) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39563) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39583) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39583) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39603) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39603) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39623) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39623) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39643) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39643) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39653) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39663) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39673) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39673) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39693) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39693) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39713) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39713) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39733) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39733) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39753) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39753) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39773) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39773) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39793) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39793) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39813) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39813) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39823) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39833) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39843) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39853) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39863) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39863) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39883) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39883) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39903) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39903) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39923) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39923) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39943) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39943) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39963) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39963) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (39983) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (39983) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40003) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (40003) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40023) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (40023) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40043) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (40043) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40063) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (40063) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40083) WIFI_BOT: 📦 收到二進位音訊封包，長度: 15 bytes[0m
+[0;32mI (40083) WIFI_BOT: 🔍 封包檔頭特徵碼: 68 07 C9 79 C8 C9 57 C0[0m
+[0;32mI (40103) WIFI_BOT: 📥 收到伺服器訊息: TTS_END[0m
+[0;32mI (40103) WIFI_BOT: 📥 收到伺服器訊息: {"status":"completed","record_id":"397a7f67-9c15-48e9-a886-bf5049ae920d","transcript":" Bye.","reply_status":"completed","reply_text":"Goodbye! If you ever need assistance or have questions, feel free to reach out. Take care! 😊","audio_url":"/recording/api/v1/audio/180f9a1c-cebb-4535-98a9-ea947b49d2f0","system_prompt":"...","tts_status":"completed","tts_audio_url":"/recording/api/v1/audio/cbcaccfa-6139-4def-a2ca-dda413d8ecf4"}[0m

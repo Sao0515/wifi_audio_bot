@@ -1,0 +1,27 @@
+Command: D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe D:\Espressif\frameworks\esp-idf-v5.5.4\tools/idf_monitor.py -p COM8 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 D:\ucl\xiaozhi\wifi_audio_bot\build\wifi_audio_bot.elf D:\ucl\xiaozhi\wifi_audio_bot\build\bootloader\bootloader.elf --force-color -m 'D:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'D:\Espressif\frameworks\esp-idf-v5.5.4\tools\idf.py'
+[0;33m--- Warning: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM8 instead...[0m
+[0;33m--- esp-idf-monitor 1.9.0 on \\.\COM8 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[1;31m--- Error: ClearCommError failed (PermissionError(13, '存取被拒。', None, 5))[0m
+[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0m--- 0x400e5c39: [0;33msilk_decode_frame[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/silk/decode_frame.c[0m[0m:[1;31m65[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x400e5c36: [0;33msilk_decode_frame[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/silk/decode_frame.c[0m[0m:[1;31m65[0m
+[0m--- 0x400dee4f: [0;33msilk_Decode[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/silk/dec_API.c[0m[0m:[1;31m355[0m
+[0m--- 0x400db785: [0;33mopus_decode_frame[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/src/opus_decoder.c[0m[0m:[1;31m474[0m
+[0m--- 0x400dc372: [0;33mopus_decode_native[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/src/opus_decoder.c[0m[0m:[1;31m862[0m
+[0m--- 0x400dc3c1: [0;33mopus_decode[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/build/esp-idf/esphome__micro-opus/opus-staged/src/opus_decoder.c[0m[0m:[1;31m893[0m
+[0m--- 0x400d9440: [0;33mwebsocket_event_handler[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/main/main.c[0m[0m:[1;31m66[0m
+[0m--- 0x4017ac45: [0;33mhandler_execute[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_event/esp_event.c[0m[0m:[1;31m136[0m
+[0m--- 0x4017a5b1: [0;33mesp_event_loop_run[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/esp_event/esp_event.c[0m[0m:[1;31m686[0m
+[0m--- 0x400d9e97: [0;33mesp_websocket_client_dispatch_event[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/managed_components/espressif__esp_websocket_client/esp_websocket_client.c[0m[0m:[1;31m243[0m
+[0m--- 0x400da005: [0;33mesp_websocket_client_recv[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/managed_components/espressif__esp_websocket_client/esp_websocket_client.c[0m[0m:[1;31m1098[0m
+[0m--- 0x400daef2: [0;33mesp_websocket_client_task[0m[0m at [0;32mD:/ucl/xiaozhi/wifi_audio_bot/managed_components/espressif__esp_websocket_client/esp_websocket_client.c[0m[0m:[1;31m1367[0m
+[0m--- 0x4008a041: [0;33mvPortTaskWrapper[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m139[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32mD:/Espressif/frameworks/esp-idf-v5.5.4/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m
